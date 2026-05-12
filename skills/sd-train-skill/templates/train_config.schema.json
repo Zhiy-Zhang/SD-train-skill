@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SD Train Skill train_config.json",
+  "type": "object",
+  "required": ["mode", "specforge_path", "target_model_path", "train_data_path", "output_dir", "num_gpus", "tp_size"],
+  "properties": {
+    "mode": {"type": "string", "enum": ["online", "offline"]},
+    "specforge_path": {"type": "string"},
+    "target_model_path": {"type": "string"},
+    "draft_model_config": {"type": ["string", "null"]},
+    "train_data_path": {"type": "string"},
+    "output_dir": {"type": "string"},
+    "cache_dir": {"type": "string"},
+    "hidden_states_path": {"type": ["string", "null"]},
+    "num_gpus": {"type": "integer", "minimum": 1},
+    "tp_size": {"type": "integer", "minimum": 1},
+    "chat_template": {"type": "string"},
+    "batch_size": {"type": "integer", "minimum": 1},
+    "learning_rate": {"type": "number"},
+    "max_length": {"type": "integer", "minimum": 1},
+    "ttt_length": {"type": "integer", "minimum": 1}
+  }
+}

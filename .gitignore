@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+.DS_Store
+sd_train_run_*/
+logs/
+outputs/
+cache/
+*.log
