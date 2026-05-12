@@ -2,7 +2,7 @@
 
 End-to-end SpecForge Eagle3 training skill for environment checks, dataset validation, length-aware planning, launch orchestration, and evidence-based retries.
 
-![SD Train Skill workflow](assets/sd_train_workflow-v4.png)
+![SD Train Skill workflow](assets/sd_train_workflow.png)
 
 ## What It Automates
 
